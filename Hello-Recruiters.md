@@ -29,7 +29,7 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 ## Experience
 
 * Business Intelligence Consultant - Axcel Academy 
-* Business Intelligence Consultant - Aberdeen City Council 
+* Business Intelligence Consultant - Aberdeen City Council
 * Information System Analyst - The Estée Lauder Companies Inc
 
 ## Education
@@ -44,6 +44,18 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 ## Skills
 
 Markdown • Jira • Software Documentation • Search Engine Optimization (SEO) • Research • English • Creative Writing • Technical Writing • Technical Documentation • İngilizge
+
+## Videos
+
+#### University of Aberdeen Graduation Project Video
+
+<div align="left">
+   <a href="https://youtube/watch?v=zuKgYHby4h8">
+      <img src="https://img.youtube.com/vi/zuKgYHby4h8/0.jpg" style="width:100%;">
+   </a>
+
+</div>
+
 
 ## Awards
 ##### Exceeding Expectations in Written Communications
