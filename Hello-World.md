@@ -33,6 +33,7 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 
 Markdown • Jira • Software Documentation • Search Engine Optimization (SEO) • Research • English • Creative Writing • Technical Writing • Technical Documentation • İngilizge
 
-## Certificates
+## Awards
 
+![](https://github.com/realhabib/realsportfolio/blob/main/Exceeding%20Expectations.jpg)
 
