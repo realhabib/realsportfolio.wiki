@@ -1,0 +1,33 @@
+### Hello World! 
+#### Welcome to my wiki. This first page is a snapshot of my adventures in the corporate and educational systems! 
+
+Yes, ok it's just a CV ;)
+
+## Summary
+
+My experience in both the IT and the writing industries enriches my knowledge with unique insights and strong technical skills. I have experience using Power BI, Tableau, and Microsoft applications. I have also developed strong skills in technical and user documentation using English and Arabic. My career has taken me to multiple locations such as:
+
+* UK: Portsmouth, Bath & Aberdeen
+* UAE: Dubai & Sharjah
+* Turkey: Istanbul
+
+My travels have helped me develop strong interpersonal skills and a wide range of understanding of different cultures around the world.
+
+
+## Experience
+
+* Business Intelligence Consultant - Axcel Academy 
+* Business Intelligence Consultant - Aberdeen City Council 
+* Information System Analyst - The Estée Lauder Companies Inc
+
+## Education
+
+* Bath Spa University - Master of Arts - MA, Creative Writing 
+* University of Aberdeen - Master of Science - MS, Information Technology
+* American University of Sharjah - Bachelor of Science - BS, Management Information Systems
+
+
+## Skills
+
+Markdown • Jira • Software Documentation • Search Engine Optimization (SEO) • Research • English • Creative Writing • Technical Writing • Technical Documentation • İngilizge
+
