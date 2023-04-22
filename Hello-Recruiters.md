@@ -50,7 +50,7 @@ Markdown • Jira • Software Documentation • Search Engine Optimization (SEO
 #### University of Aberdeen Graduation Project Video
 
 <div align="left">
-   <a href="https://youtube/watch?v=zuKgYHby4h8">
+   <a href="https://youtu.be/zuKgYHby4h8">
       <img src="https://img.youtube.com/vi/zuKgYHby4h8/0.jpg" style="width:100%;">
    </a>
 
