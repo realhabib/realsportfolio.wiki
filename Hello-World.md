@@ -22,12 +22,17 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 
 ## Education
 
-* Bath Spa University - Master of Arts - MA, Creative Writing 
-* University of Aberdeen - Master of Science - MS, Information Technology
-* American University of Sharjah - Bachelor of Science - BS, Management Information Systems
-
+| University | Level | Degree | Graduation Date
+--- | --- | --- | --- 
+| American University of Sharjah | Bachelor of Science - BS | Management Information Systems| 2017
+| American University of Sharjah | Bachelor of Science - Minor | Supply Chain Management| 2017
+| University of Aberdeen | Master of Science - MS | Information Technology | 2018
+| Bath Spa University | Master of Arts - MA | Creative Writing | 2021
 
 ## Skills
 
 Markdown • Jira • Software Documentation • Search Engine Optimization (SEO) • Research • English • Creative Writing • Technical Writing • Technical Documentation • İngilizge
+
+## Certificates
+
 
