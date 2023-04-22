@@ -1,7 +1,19 @@
-### Hello World! 
-#### Welcome to my wiki. This first page is a snapshot of my adventures in the corporate and educational systems! 
+### Hello Recruiters!  
+#### Welcome to my wiki :)
+#### This first page is a snapshot of my adventures in the corporate and educational systems! 
 
-Yes, ok it's just a CV ;)
+#### Yes, ok it's just a CV ;)
+
+##### Contact me at:
+[My Email](mailto:real.bakhit@outlook.com)
+
+## Contents
+
+[Summary](#Summay) |
+[Experience](#Experience) |
+[Education](#Education) |
+[Skills](#Skills) |
+[Awards](#Awards) 
 
 ## Summary
 
@@ -34,6 +46,7 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 Markdown • Jira • Software Documentation • Search Engine Optimization (SEO) • Research • English • Creative Writing • Technical Writing • Technical Documentation • İngilizge
 
 ## Awards
-
+##### Exceeding Expectations in Written Communications
 ![](https://github.com/realhabib/realsportfolio/blob/main/Exceeding%20Expectations.jpg)
+
 
