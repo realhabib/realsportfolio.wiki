@@ -51,7 +51,7 @@ Markdown • Jira • Software Documentation • Search Engine Optimization (SEO
 
 <div align="left">
    <a href="https://youtu.be/zuKgYHby4h8">
-      <img src="https://img.youtu.be/vi/zuKgYHby4h8/0.jpg" style="width:100%;">
+      <img src="https://github.com/realhabib/realsportfolio/blob/main/BackgroundV1.jpg" style="width:10%;">
    </a>
 
 </div>
