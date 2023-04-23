@@ -2,7 +2,7 @@
 #### Welcome to my wiki :)
 #### This first page is a snapshot of my adventures in the corporate and educational systems! 
 
-#### Yes, ok it's just a CV ;)
+#### Yes, ok it's a CV ;)
 
 ##### Contact me at:
 [My Email](mailto:real.bakhit@outlook.com)
@@ -52,6 +52,11 @@ Markdown • Jira • Software Documentation • Search Engine Optimization (SEO
 [Technical Writing: How to Write Software Documentation](https://www.udemy.com/certificate/UC-729640c8-4a30-4bcf-9506-656db78173b1/?utm_source=sendgrid.com&utm_medium=email&utm_campaign=email) 
 
 ![](https://github.com/realhabib/realsportfolio/blob/main/udemy1.jpg)
+
+[Learn API Technical Writing 2: REST for Writers](https://www.udemy.com/certificate/UC-2b4eecd9-962d-4a0a-ae4f-d49a6d013c44/) 
+
+![](https://github.com/realhabib/realsportfolio/blob/main/udemy2.jpg)
+
 
 ## Awards
 ##### Exceeding Expectations in Written Communications
