@@ -57,6 +57,10 @@ Markdown • Jira • Software Documentation • Search Engine Optimization (SEO
 
 ![](https://github.com/realhabib/realsportfolio/blob/main/udemy2.jpg)
 
+[The Art of API Documentation](https://www.udemy.com/certificate/UC-114c0d9d-fc0a-4962-a757-261c63ec8afe/)
+
+![](https://github.com/realhabib/realsportfolio/blob/main/udemy3.jpg)
+
 
 ## Awards
 ##### Exceeding Expectations in Written Communications
