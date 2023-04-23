@@ -49,9 +49,13 @@ Markdown • Jira • Software Documentation • Search Engine Optimization (SEO
 
 ## Certificates
 
-#### Technical Writing: How to Write Software Documentation
+[Technical Writing: How to Write Software Documentation](https://www.udemy.com/certificate/UC-729640c8-4a30-4bcf-9506-656db78173b1/?utm_source=sendgrid.com&utm_medium=email&utm_campaign=email) 
 
 ![](https://github.com/realhabib/realsportfolio/blob/main/udemy1.jpg)
+
+## Awards
+##### Exceeding Expectations in Written Communications
+![](https://github.com/realhabib/realsportfolio/blob/main/Exceeding%20Expectations.jpg)
 
 ## Videos
 
@@ -73,9 +77,6 @@ Markdown • Jira • Software Documentation • Search Engine Optimization (SEO
 
 </div>
 
-
-## Awards
-##### Exceeding Expectations in Written Communications
-![](https://github.com/realhabib/realsportfolio/blob/main/Exceeding%20Expectations.jpg)
-
+##### Contact me at:
+[My Email](mailto:real.bakhit@outlook.com)
 
