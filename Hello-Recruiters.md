@@ -13,6 +13,7 @@
 [Experience](#Experience) |
 [Education](#Education) |
 [Skills](#Skills) |
+[Certificates](#Certificates) |
 [Awards](#Awards) |
 [Videos](#Videos)
 
@@ -45,6 +46,10 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 ## Skills
 
 Markdown • Jira • Software Documentation • Search Engine Optimization (SEO) • Research • English • Creative Writing • Technical Writing • Technical Documentation • İngilizge
+
+## Certificates
+
+
 
 ## Videos
 
