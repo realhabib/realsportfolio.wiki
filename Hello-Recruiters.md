@@ -46,9 +46,9 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 
 ## Projects
 
-[Data Observatory User Manual](https://github.com/realhabib/realsportfolio/blob/main/Team%20Alpha%20ACCDO%20User%20Manual.pdf) 
+* [Data Observatory User Manual](https://github.com/realhabib/realsportfolio/blob/main/Team%20Alpha%20ACCDO%20User%20Manual.pdf) 
 
-[Data Observatory Maintenance Guide](https://github.com/realhabib/realsportfolio/blob/main/Team%20Alpha%20ACCDO%20Maintenance%20Guide.pdf)
+* [Data Observatory Maintenance Guide](https://github.com/realhabib/realsportfolio/blob/main/Team%20Alpha%20ACCDO%20Maintenance%20Guide.pdf)
 
 ## Skills
 
