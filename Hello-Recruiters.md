@@ -50,6 +50,8 @@ My travels have helped me develop strong interpersonal skills and a wide range o
 
 * [Data Observatory Maintenance Guide](https://github.com/realhabib/realsportfolio/blob/main/Team%20Alpha%20ACCDO%20Maintenance%20Guide.pdf)
 
+* [BI Lecture example](https://github.com/realhabib/realsportfolio/blob/main/BI%20Lecture%203.pdf)
+
 ## Skills
 
 Markdown • Jira • Software Documentation • Search Engine Optimization (SEO) • Research • English • Creative Writing • Technical Writing • Technical Documentation • İngilizge
